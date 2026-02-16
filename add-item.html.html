@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add New Item</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="setItemID()">
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="add-item.html">Add Item</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h1>Add New Inventory Item</h1>
+
+<form onsubmit="return saveItem()">
+
+<label>Item ID</label>
+<input type="text" id="itemId" readonly>
+
+<label>Item Name</label>
+<input type="text" id="itemName" required>
+
+<label>Category</label>
+<select id="category" required>
+    <option value="">Select category</option>
+    <option>Electronics</option>
+    <option>Furniture</option>
+    <option>Stationery</option>
+</select>
+
+<label>Quantity</label>
+<input type="number" id="quantity" min="1" required>
+
+<label>Condition</label>
+<div class="inline">
+    <input type="radio" name="condition" value="New" required> New
+    <input type="radio" name="condition" value="Used"> Used
+</div>
+
+<label>Unit Price</label>
+<input type="number" id="price" required>
+
+<label>Date Added</label>
+<input type="date" id="dateAdded" required>
+
+<button type="submit">Save Item</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
